@@ -1,3 +1,24 @@
+TRANSCRIPTOR EN VIVO - VERSIÓN WINDOWS (icono para activar/desactivar)
+=====================================================================
+
+  dist\TranscriptorVivo\TranscriptorVivo.exe
+
+Abre el .exe y aparece un icono de micrófono junto al reloj (si no lo ves,
+está en la flecha ^ de la bandeja):
+
+  - Clic izquierdo o Ctrl+Alt+T : activar / desactivar
+  - Clic derecho                : menú (abrir transcripción, carpeta, salir)
+  - Gris = apagado, ámbar = cargando modelo, verde = escuchando.
+
+Cada activación crea un .txt nuevo en  C:\Users\TU_USUARIO\Transcripciones.
+La primera vez descarga el modelo (~150 MB); después funciona sin internet.
+Para otro modelo o idioma, define antes de abrirlo las variables de entorno
+TV_MODELO (p. ej. small.en) y TV_IDIOMA (p. ej. es). Registro de errores:
+%LOCALAPPDATA%\TranscriptorVivo\log.txt
+
+Para regenerar el .exe:  construir_exe.bat
+También funciona por consola:  python transcriptor.py  (opciones abajo)
+
 TRANSCRIPTOR EN VIVO (Linux)
 ============================
 
